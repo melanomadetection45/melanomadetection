@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Feedback</title>
+</head>
+<body>
+
+<h2>Feedbacks</h2>
+
+<table border="1" cellpadding="10">
+    <tr>
+        <th>SI NO</th>
+        <th>Feedback</th>
+        <th>Date</th>
+    </tr>
+    {% for user in users %}
+    <tr>
+        <td>{{ user.user_id.id }}</td>
+        <td>{{ user.feedback }}</td>
+        <td>{{ user.date }}</td>
+    </tr>
+     {% endfor %}
+</table>
+</body>
+</html>

@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Empty Complaints Table</title>
+</head>
+<body>
+
+<h2>Complaints Table</h2>
+
+<table border="1" cellpadding="10">
+    <tr>
+        <th>SI NO</th>
+        <th>Name</th>
+        <th>Complaints</th>
+        <th>Reply</th>
+    </tr>
+    {% for user in users %}
+    <tr>
+        <td>{{ user.user_id.id }}</td>
+        <td>{{ user.user_id.name }}</td>
+        <td>{{ user.complaints }}</td>
+        {% if user.replies %}
+        <td>{{ user.replies }}</td>
+        {% else %}
+        <td>
+            <form method="post" action="ComplaintReply/{{user.id}}">
+                {% csrf_token %}
+                <input type="text" name="reply" placeholder="Enter reply">
+                <button type="submit">Submit</button>
+            </form>
+        </td>
+        {% endif %}
+    </tr>
+    {% endfor %}
+</table>
+
+</body>
+</html>

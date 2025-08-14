@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<body>
+<h2>USER DETAILS</h2>
+<table border="1">
+  <tr>
+    <th>SI No</th>
+    <th>Name</th>
+    <th>Gender</th>
+    <th>Age</th>
+    <th>Address</th>
+    <th>Phone No</th>
+    <th>Email ID</th>
+  </tr>
+  {% for user in users %}
+  <tr>
+    <td>{{ user.login_id.id }}</td>
+    <td>{{ user.name }}</td>
+    <td>{{ user.age }}</td>
+    <td>{{ user.gender }}</td>
+    <td>{{ user.address }}</td>
+    <td>{{ user.phone_no }}</td>
+    <td>{{ user.email_id }}</td>
+  </tr>
+  {% endfor %}
+</table>
+
+</body>
+</html>
