@@ -5,7 +5,7 @@ from django.urls import path
 from MelanomaApp.views import *
 
 urlpatterns = [
-    path('LoginPage', LoginPage.as_view(), name='LoginPage'),
+    path('', LoginPage.as_view(), name='LoginPage'),
     path('ImagePage', ImagePage.as_view(), name='ImagePage'),
     path('ManageuserPage', ManageuserPage.as_view(), name='ManageuserPage'),
     path('RegistrationPage', RegistrationPage.as_view(), name='RegistrationPage'),
